@@ -5,4 +5,6 @@ This is a simple calculator written in C that calculates:
 2)sutractions
 3)multiplications
 4)divitions
-5)square roots and powers
+5)square roots and powers.
+
+the language of the calculator is in italian
